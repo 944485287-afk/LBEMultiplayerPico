@@ -15,7 +15,7 @@ MonoBehaviour:
   IsDefault: 0
   List:
   - Override: 0
-    Prefab: {fileID: 4507344426678272131, guid: 673673832bc8031418aed835e70d2847,
+    Prefab: {fileID: 7069988856436513623, guid: c69576604698c354fa81aceffeab1693,
       type: 3}
     SourcePrefabToOverride: {fileID: 0}
     SourceHashToOverride: 0
